@@ -1,6 +1,19 @@
 
 ---
 
+**<details><summary>Version 1.2.0</summary>**
+
+ - Added 69 *nice* new painting variants.
+ - Added a painting "apparatus" in the gallery room if you have configured the animal trophies off.
+ - Tweaked some light fade distances.
+ - Fixed invisible collider atop living room stairs.
+ - Fixed baboon hawk head apparatus not playing sound on initial pick up.
+ - Fixed scale of radar map in bathroom.
+
+ </details>
+
+---
+
 **<details><summary>Version 1.1.0</summary>**
 
  - Courtyard now uses glass doors and has an audio reverb change.
